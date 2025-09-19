@@ -1,7 +1,7 @@
 import java.util.List;
 import java.util.stream.Gatherers;
 
-public class StreamGatherers {
+public class StreamGatherersTemperature {
     public static void main(String[] args) {
         // 15 days; a clear 4-day increasing run sits in the middle
         List<Integer> temps = List.of(

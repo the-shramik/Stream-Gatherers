@@ -1,7 +1,7 @@
 import java.util.List;
 import java.util.stream.IntStream;
 
-public class WithoutStreamGatherers {
+public class WithoutStreamGatherersTemperature {
     public static void main(String[] args) {
         List<Integer> temps = List.of(33, 31, 29, 28, 21, 24, 26, 29, 31, 30, 27, 25, 24, 22, 21);
 
